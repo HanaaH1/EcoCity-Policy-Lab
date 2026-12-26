@@ -1,0 +1,89 @@
+<!DOCTYPE html> 
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+        <tile>EcoCity - The Policy Lab</tile>
+        <link rel = "stylesheet" href = "style.css">
+    </head>
+    <body>
+        <header class = "navbar">
+            <a href = "#" class = "logo">EcoCity<span>.</span></a>
+            <nav>
+                <a href = "explore">Explore</a>
+                <a href = "about">About</a>
+            </nav>
+        </header>
+        <main>
+            <section class = "hero">
+                <p class = "eyebrow">AN INTERACTIVE POLICY EXPERIENCE</p>
+                <h1>Who gets to shape a sustainable destination?</h1>
+                <p class = "hero-description">Explore how policy decisions influence tourism, environmental protection, and local communtiies.</p>
+                <a href = "explore" class="explore-button">
+                    Explore the map ↓
+                </a>
+            </section>
+            <section class ="explore-section" id="explore">
+                <div class = "section-heading">
+                    <p class = "eyebrow">01 / REAL-WORLD CASE STUDIES</p>
+                    <h2>Explore the region</h2>
+                    <p>Select a location to discover its approach to sustainable tourism.</p>
+                </div>
+                <div class = "explore-layout">
+                    <div class = "map-container">
+                        <div class = "map-label">ARABIAN PENINSULA</div>
+                        <!--svg allows us to make images by coding-->
+                        <svg class = "map-art" 
+                        viewBox = "0 0 800 520"
+                        role = "img"
+                        aria-label="illustration of the Arabian Peninsula with clickable locations for sustainable tourism case studies.">
+                            <rect width = "800" height = "520" fill = "#B9DDD5"/>
+                            <!-- to make details in the sea part of the drawing-->
+                             <path d="M0 100 Q120 80 200 130 T400 120" 
+                             fill = "none" 
+                             stroke = "#E3F3E9" 
+                             stroke-width = "4"/>
+                             <path d="M0 420 Q180 370 320 440"
+                             fill = "none"
+                             stroke = "#E3F3E9"
+                             stroke-width="3"/>
+                             <path
+                            d="M190 65
+                               L390 55
+                               L510 100
+                               L620 160
+                               L660 240
+                               L625 320
+                               L550 370
+                               L480 450
+                               L340 470
+                               L255 405
+                               L200 330
+                               L145 250
+                               L160 155 Z"
+                            fill="#E7D8B6"
+                            stroke="#C3AD85"
+                            stroke-width="4"/>
+                            <!--details of landscape-->
+                            <path d="M270 180 Q360 130 450 200 T560 245"
+                            fill="none"
+                            stroke="#D0BC93"
+                            stroke-width="5"
+                            stroke-linecap="round"/>
+
+                            <path d="M300 300 Q390 250 470 330"
+                            fill = "none"
+                            stroke = "#D0BC93"
+                            stroke-width="4"
+                            stroke-linecap="round"/>
+
+                            <text x = "350" y ="270" fill = "#C3AD85" font-size="23" font-weight="bold">SAUDI ARABIA</text>
+                            
+
+                        </svg>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
