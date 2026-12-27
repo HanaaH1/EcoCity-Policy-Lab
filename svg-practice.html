@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoCity SVG Practice</title>
+</head>
+<body>
+
+    <svg viewBox="0 0 400 250"
+         width="600">
+
+        <!-- Ocean -->
+        <rect width="400" height="250"
+              fill="CYAN"/>
+
+        <!-- Island -->
+        <path d="M90 100
+                 Q120 55 180 80
+                 Q240 65 280 115
+                 Q300 160 240 180
+                 Q180 210 120 170
+                 Q70 150 90 100 Z"
+              fill="#E7D8B6"
+              stroke="#C3AD85"
+              stroke-width="3"/>
+
+        <!-- Vegetation -->
+        <ellipse cx="170" cy="120"
+                 rx="40" ry="22"
+                 fill="#819B70"/>
+
+        <!-- Hotel -->
+        <rect x="100" y="115"
+              width="35" height="25"
+              fill="#D68A58"/>
+
+        <!-- Roof -->
+        <path d="M95 115
+                 L117.5 99
+                 L140 115 Z"
+              fill="#816C4C"/>
+        
+        <!--Second vegetation: must be behind the hotel and more down from the first vegetation-->
+        <ellipse cx="220" cy="155"
+                 rx="40"  ry="22"
+                 fill="#819B70"/>
+        
+        <!--Window: must fit inside the boundaries of the hotel from x=100 to x=135 and from y=115 to y=140-->
+        <rect x="110" y="130"
+                width="15" height="10"
+                stroke="#000000"
+                stroke-width="3"
+                fill="GRAY"/>
+
+    </svg>
+
+</body>
+</html>

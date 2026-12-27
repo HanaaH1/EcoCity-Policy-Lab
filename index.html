@@ -3,7 +3,7 @@
     <head>
         <meta charset = "UTF-8">
         <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
-        <tile>EcoCity - The Policy Lab</tile>
+        <title>EcoCity - The Policy Lab</title>
         <link rel = "stylesheet" href = "style.css">
     </head>
     <body>
@@ -33,20 +33,30 @@
                     <div class = "map-container">
                         <div class = "map-label">ARABIAN PENINSULA</div>
                         <!--svg allows us to make images by coding-->
+                        <!--Scalable Vector Graphics to describe shapes using code. y-axis increased downwards-->
                         <svg class = "map-art" 
                         viewBox = "0 0 800 520"
                         role = "img"
                         aria-label="illustration of the Arabian Peninsula with clickable locations for sustainable tourism case studies.">
-                            <rect width = "800" height = "520" fill = "#B9DDD5"/>
+                        <!--viewBox: starting x coordinate, starting y coordinate, width of drawing space, height of drawing space. Where you want the drawing the begin and how far you want it to go-->    
+                       <!--rect = rectangle covering entire canvas--> <rect width = "800" height = "520" fill = "#B9DDD5"/>
                             <!-- to make details in the sea part of the drawing-->
                              <path d="M0 100 Q120 80 200 130 T400 120" 
                              fill = "none" 
                              stroke = "#E3F3E9" 
                              stroke-width = "4"/>
+                             <!--stroke = outline color (border)-->
+                             <!--fill=none prevents from filling space underneath the curve-->
+                             <!--stroke-linecap="round" rounds the ends of the line-->
                              <path d="M0 420 Q180 370 320 440"
                              fill = "none"
                              stroke = "#E3F3E9"
                              stroke-width="3"/>
+                             <!--Ellipse: (cx,cy)=center; rx=horizontal radius; ry=vertical radius-->
+                             <!--M=move to a coordinate without drawing
+                             L=draw a line from the position in the previous line to the new one declared L(x) (y)
+                             Z= connect the last point back to starting point to close the shape
+                             Q= draw a curve from Q(x1) (y1) (x2) (y2)-->
                              <path
                             d="M190 65
                                L390 55
@@ -82,9 +92,29 @@
                             <text x="65" y="280" fill="#FFFFFF" font-size="19" font-weight="bold">RED SEA</text>
                             <text x="640" y="180" fill="#FFFFFF" font-size="16">GULF</text>
                         </svg>
+                        <button class="map-pin saudi-pin" data-case="saudi" aria-label = "Explore Saudi Arabia" aria-pressed="true"><span></span>Saudi Arabia</button>
+                        <button class="map-pin uae-pin" data-case="uae" aria-label = "Explore UAE" aria-pressed="false"><span></span>UAE</button>
+                        <p class="map-note">Schematic illustration - not to scale.</p>
                     </div>
+                    <article class="info-panel">
+                        <p class="eyebrow" id="case-type">
+                            TOURISM DEVELOPMENT PROJECT
+                        </p>
+                        <h2 id="case-title">The Red Sea Global</h2>
+                        <p id="case-description">Discover Saudi Arabia's approach to regenerative tourism development.</p>
+                        <h3>Key Information</h3>
+                        <ul id="case-facts"></ul>
+                        <a id="case-source" href="https://www.vision2030.gov.sa/en/explore/projects/red-sea-global" target="_blank" rel="noopener noreferrer">Explore official source ↗</a>
+                    </article>
                 </div>
             </section>
+            <section class="about-section" id="about">
+                <p class="eyebrow">THE BIGGER QUESTION</p>
+                <h2>Development and conservation can work together.</h2>
+                <p>But the decisions behind them matter. Explore how policies shape the future of sustainable tourism.</p>
+            </section>
         </main>
+        <footer>EcoCity: The Policy Lab • An educational exploration</footer>
+        <script src="script.js"></script>
     </body>
 </html>
