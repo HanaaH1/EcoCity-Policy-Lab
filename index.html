@@ -1,63 +1,79 @@
-<!DOCTYPE html> 
-<html lang = "en">
-    <head>
-        <meta charset = "UTF-8">
-        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
-        <title>EcoCity - The Policy Lab</title>
-        <link rel = "stylesheet" href = "style.css">
-    </head>
-    <body>
-        <header class = "navbar">
-            <a href = "#" class = "logo">EcoCity<span>.</span></a>
-            <nav>
-                <a href = "explore">Explore</a>
-                <a href = "about">About</a>
-            </nav>
-        </header>
-        <main>
-            <section class = "hero">
-                <p class = "eyebrow">AN INTERACTIVE POLICY EXPERIENCE</p>
-                <h1>Who gets to shape a sustainable destination?</h1>
-                <p class = "hero-description">Explore how policy decisions influence tourism, environmental protection, and local communtiies.</p>
-                <a href = "explore" class="explore-button">
-                    Explore the map ↓
-                </a>
-            </section>
-            <section class ="explore-section" id="explore">
-                <div class = "section-heading">
-                    <p class = "eyebrow">01 / REAL-WORLD CASE STUDIES</p>
-                    <h2>Explore the region</h2>
-                    <p>Select a location to discover its approach to sustainable tourism.</p>
-                </div>
-                <div class = "explore-layout">
-                    <div class = "map-container">
-                        <div class = "map-label">ARABIAN PENINSULA</div>
-                        <!--svg allows us to make images by coding-->
-                        <!--Scalable Vector Graphics to describe shapes using code. y-axis increased downwards-->
-                        <svg class = "map-art" 
-                        viewBox = "0 0 800 520"
-                        role = "img"
-                        aria-label="illustration of the Arabian Peninsula with clickable locations for sustainable tourism case studies.">
-                        <!--viewBox: starting x coordinate, starting y coordinate, width of drawing space, height of drawing space. Where you want the drawing the begin and how far you want it to go-->    
-                       <!--rect = rectangle covering entire canvas--> <rect width = "800" height = "520" fill = "#B9DDD5"/>
-                            <!-- to make details in the sea part of the drawing-->
-                             <path d="M0 100 Q120 80 200 130 T400 120" 
-                             fill = "none" 
-                             stroke = "#E3F3E9" 
-                             stroke-width = "4"/>
-                             <!--stroke = outline color (border)-->
-                             <!--fill=none prevents from filling space underneath the curve-->
-                             <!--stroke-linecap="round" rounds the ends of the line-->
-                             <path d="M0 420 Q180 370 320 440"
-                             fill = "none"
-                             stroke = "#E3F3E9"
-                             stroke-width="3"/>
-                             <!--Ellipse: (cx,cy)=center; rx=horizontal radius; ry=vertical radius-->
-                             <!--M=move to a coordinate without drawing
-                             L=draw a line from the position in the previous line to the new one declared L(x) (y)
-                             Z= connect the last point back to starting point to close the shape
-                             Q= draw a curve from Q(x1) (y1) (x2) (y2)-->
-                             <path
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoCity — The Policy Lab</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo-link"><img src="ecocitylogo.png" class="logo"></a>
+        <nav>
+            <a href="#explore">Explore</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <p class="eyebrow">AN INTERACTIVE POLICY EXPERIENCE</p>
+
+            <h1>Who gets to shape a sustainable destination?</h1>
+
+            <p class="hero-description">
+                Explore how policy decisions influence tourism,
+                environmental protection, and local communities.
+            </p>
+
+            <a href="#explore" class="explore-button">
+                Explore the map ↓
+            </a>
+        </section>
+
+        <section class="explore-section" id="explore">
+
+            <div class="section-heading">
+                <p class="eyebrow">01 / REAL-WORLD CASE STUDIES</p>
+                <h2>Explore the region</h2>
+                <p>Select a location to discover its approach
+                   to sustainable tourism.</p>
+            </div>
+
+            <div class="explore-layout">
+
+                <div class="map-container">
+
+                    <div class="map-label">ARABIAN PENINSULA</div>
+
+                    <svg class="map-art"
+                         viewBox="0 0 800 520"
+                         role="img"
+                         aria-label="Schematic illustration of the Arabian Peninsula">
+
+                        <rect width="800" height="520"
+                              fill="#B9DDD5"/>
+
+                        <!-- Decorative sea details -->
+                        <path d="M0 100 Q120 70 200 130
+                                 T400 120"
+                              fill="none"
+                              stroke="#E3F3E9"
+                              stroke-width="3"/>
+
+                        <path d="M0 420 Q180 370 320 440"
+                              fill="none"
+                              stroke="#E3F3E9"
+                              stroke-width="3"/>
+
+                        <!-- Simplified Arabian landmass -->
+                        <path
                             d="M190 65
                                L390 55
                                L510 100
@@ -74,47 +90,121 @@
                             fill="#E7D8B6"
                             stroke="#C3AD85"
                             stroke-width="4"/>
-                            <!--details of landscape-->
-                            <path d="M270 180 Q360 130 450 200 T560 245"
-                            fill="none"
-                            stroke="#D0BC93"
-                            stroke-width="5"
-                            stroke-linecap="round"/>
 
-                            <path d="M300 300 Q390 250 470 330"
-                            fill = "none"
-                            stroke = "#D0BC93"
-                            stroke-width="4"
-                            stroke-linecap="round"/>
+                        <!-- Landscape details -->
+                        <path d="M270 180 Q360 130 450 200
+                                 T560 245"
+                              fill="none"
+                              stroke="#D0BC93"
+                              stroke-width="5"
+                              stroke-linecap="round"/>
 
-                            <text x = "350" y ="270" fill = "#C3AD85" font-size="23" font-weight="bold">SAUDI ARABIA</text>
-                            <text x="545" y="345" fill="#816C4C" font-size="17" font-weight="bold">UAE</text>
-                            <text x="65" y="280" fill="#FFFFFF" font-size="19" font-weight="bold">RED SEA</text>
-                            <text x="640" y="180" fill="#FFFFFF" font-size="16">GULF</text>
-                        </svg>
-                        <button class="map-pin saudi-pin" data-case="saudi" aria-label = "Explore Saudi Arabia" aria-pressed="true"><span></span>Saudi Arabia</button>
-                        <button class="map-pin uae-pin" data-case="uae" aria-label = "Explore UAE" aria-pressed="false"><span></span>UAE</button>
-                        <p class="map-note">Schematic illustration - not to scale.</p>
-                    </div>
-                    <article class="info-panel">
-                        <p class="eyebrow" id="case-type">
-                            TOURISM DEVELOPMENT PROJECT
-                        </p>
-                        <h2 id="case-title">The Red Sea Global</h2>
-                        <p id="case-description">Discover Saudi Arabia's approach to regenerative tourism development.</p>
-                        <h3>Key Information</h3>
-                        <ul id="case-facts"></ul>
-                        <a id="case-source" href="https://www.vision2030.gov.sa/en/explore/projects/red-sea-global" target="_blank" rel="noopener noreferrer">Explore official source ↗</a>
-                    </article>
+                        <path d="M300 300 Q390 250 470 330"
+                              fill="none"
+                              stroke="#D0BC93"
+                              stroke-width="4"
+                              stroke-linecap="round"/>
+
+                        <text x="350" y="270"
+                              fill="#816C4C"
+                              font-size="23"
+                              font-weight="bold">
+                            SAUDI ARABIA
+                        </text>
+
+                        <text x="545" y="345"
+                              fill="#816C4C"
+                              font-size="17"
+                              font-weight="bold">
+                            UAE
+                        </text>
+
+                        <text x="65" y="280"
+                              fill="#FFFFFF"
+                              font-size="19"
+                              font-weight="bold">
+                            RED SEA
+                        </text>
+
+                        <text x="640" y="180"
+                              fill="#FFFFFF"
+                              font-size="16">
+                            GULF
+                        </text>
+
+                    </svg>
+
+                    <button class="map-pin saudi-pin"
+                            data-case="saudi"
+                            aria-label="Explore Saudi Arabia"
+                            aria-pressed="true">
+                        <span></span>
+                        Saudi Arabia
+                    </button>
+
+                    <button class="map-pin uae-pin"
+                            data-case="uae"
+                            aria-label="Explore UAE"
+                            aria-pressed="false">
+                        <span></span>
+                        UAE
+                    </button>
+
+                    <p class="map-note">
+                        Schematic illustration — not to scale.
+                    </p>
+
                 </div>
-            </section>
-            <section class="about-section" id="about">
-                <p class="eyebrow">THE BIGGER QUESTION</p>
-                <h2>Development and conservation can work together.</h2>
-                <p>But the decisions behind them matter. Explore how policies shape the future of sustainable tourism.</p>
-            </section>
-        </main>
-        <footer>EcoCity: The Policy Lab • An educational exploration</footer>
-        <script src="script.js"></script>
-    </body>
+
+                <article class="info-panel">
+
+                    <p class="eyebrow" id="case-type">
+                        TOURISM DEVELOPMENT PROJECT
+                    </p>
+
+                    <h2 id="case-title">The Red Sea Global</h2>
+
+                    <p id="case-description">
+                        Discover Saudi Arabia's approach to
+                        regenerative tourism development.
+                    </p>
+
+                    <h3>Key information</h3>
+
+                    <ul id="case-facts"></ul>
+
+                    <a id="case-source"
+                       href="https://www.vision2030.gov.sa/en/explore/projects/red-sea-global"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Explore official source ↗
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="about-section" id="about">
+            <p class="eyebrow">THE BIGGER QUESTION</p>
+
+            <h2>Development and conservation can work together.</h2>
+
+            <p>
+                But the decisions behind them matter.
+                Explore how policies can shape the future
+                of sustainable tourism.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        EcoCity: The Policy Lab · An educational exploration
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
 </html>

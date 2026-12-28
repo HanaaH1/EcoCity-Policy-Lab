@@ -10,7 +10,7 @@ html {
 body {
     background-color: #F6F4EC;
     color: #123A36;
-    font-family: Arial, sans-serif
+    font-family: monospace
 }
 
 .navbar {
@@ -23,14 +23,9 @@ body {
 }
 
 .logo {
-    color: #123A36;
-    font-size: 25px;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-.logo span {
-    color: #D68A58;
+   width: 180px;
+   height: auto;
+   display:block;
 }
 
 .navbar nav {
@@ -62,7 +57,7 @@ body {
 /*clamp:(min, ideal size, max)*/
 .hero h1 {
     max-width: 750px;
-    font-family: Georgia, serif;
+    font-family: fantasy;
     font-size: clamp(38px, 6vw, 68px);
     line-height: 1.08;
 }
@@ -82,4 +77,21 @@ body {
     color: white;
     border-radius: 8px;
     text-decoration: none;
+}
+
+/*EXPLORE SECTION*/
+.explore-section {
+    padding: 75px 8%;
+    background-color: #EDEDE2;
+}
+.section-heading {
+    margin-bottom: 35px;
+}
+.section-heading h2 {
+    font-family: fantasy;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+.section-heading > p:last-child {
+    color: #61766B;
 }
