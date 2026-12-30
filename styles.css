@@ -95,3 +95,132 @@ body {
 .section-heading > p:last-child {
     color: #61766B;
 }
+
+.explore-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 24px;
+    align-items: stretch;
+}
+.map-container {
+    position: relative;
+    overflow: hidden;
+
+    background-color: #B9DDD5;
+    border-radius: 16px;
+    min-height: 400px;
+}
+.map-label {
+    position: absolute;
+    z-index: 2;
+    top: 18px;
+    left: 20px;
+
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #49665C;
+}
+.map-art {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.map-pin {
+    position: absolute;
+    z-index: 3;
+
+    display:flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 12px;
+    border: 2px solid #123A36;
+    border-radius: 30px;
+    background-color: #F6F4EC;
+    color: #123A36;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.map-pin:hover {
+    transform: scale(1.06);
+}
+.map-pin[aria-pressed="true"] {
+    background-color: #123A36;
+    color: white;
+}
+.map-pin span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #D68A58;
+}
+.saudi-pin {
+    left: 29%;
+    top: 51%;
+}
+.uae-pin {
+    left: 65%;
+    top: 67%;
+}
+.map-note {
+    position: absolute;
+    bottom: 12px;
+    left: 15px;
+    color: #49665C;
+    font-size: 10px;
+}
+.info-panel {
+    background-color: #F6F4EC;
+    border-radius: 16px;
+    padding: 32px;
+    border: 1px solid #DDDCCF;
+}
+.info-panel h2 {
+    font-family: monospace;
+    font-size: 29px;
+    margin-bottom: 16px;
+}
+.info-panel > p:not(.eyebrow) {
+    color: #61766B;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+.info-panel h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+.info-panel ul {
+    padding-left: 20px;
+    line-height: 1.9;
+    color: #49665C;
+    margin-bottom: 25px;
+}
+.info-panel a {
+    color: #B36E45;
+    font-weight: bold;
+    text-decoration: none;
+}
+.about-section {
+    padding: 85px 12%;
+}
+.about-section h2 {
+    font-family: monospace;
+    font-size: 38px;
+    max-width: 600px;
+}
+.about-section p:last-child {
+    color: #61766B;
+    margin-top: 18px;
+    line-height: 1.8;
+    max-width: 550px;
+}
+footer {
+    padding: 25px 8%;
+    border-top: 1px solid #DDDCCF;
+    color: #61766B;
+    font-size: 13px;
+}
